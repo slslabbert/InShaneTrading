@@ -1,0 +1,2 @@
+# InShaneTrading
+Synthetic trading
